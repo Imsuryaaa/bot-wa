@@ -1,0 +1,21 @@
+apps:
+  - name: bot-wa
+    type: web
+    env: node
+    buildCommand: npm install
+    startCommand: node index.js
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TZ
+        value: Asia/Jakarta
+      # Tambahkan variabel berikut di Render Dashboard:
+      # BOT_NUMBER, OWNER_NUMBER, PREFIX
+      # MUSIC_API_KEY, MUSIC_API_HOST, MUSIC_API_URL
+      # REPLICATE_API_KEY
+      # CLOUDCONVERT_API_KEY
+      # IMGBB_API_KEY
+      # DAILY_LIMIT
+      # GROUP_ONLY
